@@ -1,0 +1,7 @@
+{
+  "Write test attribute": {
+    "prefix": "test",
+    "description": "Write test attribute",
+    "body": ["#[test]"]
+  }
+}
